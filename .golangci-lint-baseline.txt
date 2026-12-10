@@ -1,4 +1,4 @@
-# golangci-lint: generated_at=2026-11-10T10:10:17Z
+# golangci-lint: generated_at=2026-12-10T06:28:36Z
 internal/app/app.go:20:1: godoc line is too long (83 > 77) (godoclint)	# golangci-lint:first_added=2026-11-08T23:08:39Z last_seen=2026-11-10T10:10:17Z
 internal/app/app.go:31:3: return with no blank line before (nlreturn)	# golangci-lint:first_added=2026-11-08T23:08:27Z last_seen=2026-11-10T10:10:17Z
 internal/app/app.go:49:46: Magic number: 2, in <argument> detected (mnd)	# golangci-lint:first_added=2026-11-08T23:08:27Z last_seen=2026-11-10T10:10:17Z
