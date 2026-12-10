@@ -2,7 +2,7 @@ module goodkind.io/statusline
 
 go 1.26.5
 
-toolchain go1.27.3
+toolchain go1.27.5
 
 require (
 	charm.land/lipgloss/v2 v2.0.6
